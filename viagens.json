@@ -1,0 +1,40 @@
+{
+    "viagens": [
+      {
+        "pais": "Japão",
+        "moeda": "Iene (JPY)",
+        "custo_medio_diario": 150.00,
+        "orcamento_total_estimado": 3000.00,
+        "categorias": {
+          "hospedagem": "Alta",
+          "alimentacao": "Moderada",
+          "transporte": "Alta"
+        },
+        "destinos_populares": ["Tóquio", "Quioto", "Osaka"]
+      },
+      {
+        "pais": "Portugal",
+        "moeda": "Euro (EUR)",
+        "custo_medio_diario": 100.00,
+        "orcamento_total_estimado": 2000.00,
+        "categorias": {
+          "hospedagem": "Moderada",
+          "alimentacao": "Acessível",
+          "transporte": "Moderada"
+        },
+        "destinos_populares": ["Lisboa", "Porto", "Algarve"]
+      },
+      {
+        "pais": "Tailândia",
+        "moeda": "Baht (THB)",
+        "custo_medio_diario": 45.00,
+        "orcamento_total_estimado": 900.00,
+        "categorias": {
+          "hospedagem": "Acessível",
+          "alimentacao": "Muito Acessível",
+          "transporte": "Acessível"
+        },
+        "destinos_populares": ["Bangkok", "Phuket", "Chiang Mai"]
+      }
+    ]
+  }
